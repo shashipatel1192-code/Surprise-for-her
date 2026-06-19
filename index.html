@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surprise 💌</title>
+<style>
+body{margin:0;overflow:hidden;display:flex;justify-content:center;align-items:center;height:100vh;background:linear-gradient(135deg,#ffd6e7,#e8e4ff);font-family:Arial}
+.heart{position:absolute;font-size:24px;animation:float 8s linear infinite;opacity:.7}
+@keyframes float{from{transform:translateY(110vh)}to{transform:translateY(-20vh)}}
+.card{background:rgba(255,255,255,.88);padding:2rem;border-radius:20px;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.15);animation:pop 1s}
+@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+a{display:inline-block;margin-top:1rem;padding:.9rem 1.4rem;border-radius:999px;text-decoration:none;border:1px solid #888}
+</style></head><body>
+<div class="card">
+<h1>Here is a surprise for you 💌</h1>
+<a href="message.html">Click here</a>
+</div>
+<script>
+for(let i=0;i<25;i++){
+ let d=document.createElement('div');
+ d.className='heart';
+ d.textContent='🤍';
+ d.style.left=Math.random()*100+'vw';
+ d.style.animationDuration=(5+Math.random()*5)+'s';
+ d.style.fontSize=(18+Math.random()*24)+'px';
+ document.body.appendChild(d);
+}
+</script>
+</body></html>
